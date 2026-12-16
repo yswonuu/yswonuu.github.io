@@ -426,7 +426,7 @@
 
             // 2. 處理國際運費二補（重量合計 * 50）並加入結算明細
             if (totalWeight > 0) {
-                const weightCost = Math.round(totalWeight * 50);
+                const weightCost = Math.round(totalWeight * 40);
                 total += weightCost;
                 const formattedWeight = totalWeight.toFixed(2);
                 detailsHtml += `
